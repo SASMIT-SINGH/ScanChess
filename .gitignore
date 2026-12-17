@@ -1,0 +1,37 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+# Old unused Next.js frontend
+chess_review frontend/
+
+# Stockfish binary & executables
+**/engine/
+*.exe
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Node / Vite / build output
+node_modules/
+dist/
+.next/
+.vite/
