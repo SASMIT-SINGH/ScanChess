@@ -19,9 +19,6 @@ logs/
 # Old unused Next.js frontend
 chess_review frontend/
 
-# Stockfish binary & executables
-**/engine/
-*.exe
 
 # Python
 __pycache__/
