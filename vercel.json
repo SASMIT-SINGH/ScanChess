@@ -2,11 +2,11 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
     "chess-review-backend": {
-      "root": "backend",
+      "root": "chess-review-backend",
       "framework": "fastapi"
     },
     "chess-review-frontend": {
-      "root": "frontend",
+      "root": "chess-review-frontend",
       "framework": "vite"
     }
   },
